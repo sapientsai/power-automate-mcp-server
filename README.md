@@ -4,6 +4,7 @@
 [![npm version](https://img.shields.io/npm/v/power-automate-mcp-server.svg)](https://www.npmjs.com/package/power-automate-mcp-server)
 [![npm downloads](https://img.shields.io/npm/dm/power-automate-mcp-server.svg)](https://www.npmjs.com/package/power-automate-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![power-automate-mcp-server MCP server](https://glama.ai/mcp/servers/sapientsai/power-automate-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sapientsai/power-automate-mcp-server)
 
 An MCP server that lets agents **inspect, operate, and author Microsoft Power Automate cloud
 flows** from a CLI/agent context — list and inspect flows, debug runs, check connections and
