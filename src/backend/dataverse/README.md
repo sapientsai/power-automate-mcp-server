@@ -14,7 +14,7 @@ This directory is a placeholder for a second `FlowBackend` implementation backed
 | Licensing       | Works on M365-seeded entitlements                          | Requires Power Automate/Apps **Premium** (~$15–20/user/mo) |
 | Auth audience   | `service.flow.microsoft.com`                               | `https://<org>.dynamics.com`                               |
 
-v1 targets `flow-api` because Civala is on seeded entitlements (no Premium) and needs
+v1 targets `flow-api` because the first target tenant is on seeded entitlements (no Premium) and needs
 personal-flow visibility. A Dataverse backend becomes worthwhile when running against a
 Premium tenant that wants the supported, stable surface.
 
