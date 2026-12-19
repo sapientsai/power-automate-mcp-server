@@ -14,8 +14,7 @@ and verified — gated behind `ENABLE_WRITE_OPS`, with `delete_flow` requiring `
 visual designer is still the better authoring surface for complex definitions; these tools emit
 the raw workflow-definition JSON, so prefer get_flow-as-template + targeted edits.
 
-- **Spec:** the build spec lives in the project history / Civala memory
-  (`~/.claude/projects/-Users-jordanburke-IdeaProjects-Civala/memory/project_power_automate_mcp.md`).
+- **Spec:** the build spec lives in the project history.
 - **Design references:** `../somamcp` (framework), `../microsoft-mcp-server` (sibling patterns —
   but note its auth is app-only/FastMCP-OAuth, **not** device-code).
 
@@ -78,7 +77,7 @@ On `main` (`sapientsai/power-automate-mcp-server`), `pnpm validate` green: auth,
 client, **7 read tools + 9 gated write tools** (incl. create/update/delete_flow), feedback,
 telemetry, health/info/dashboard, Docker, docs.
 
-**Verified end-to-end against a real tenant** (Civala, 2026-06-02): in-chat device-code auth
+**Verified end-to-end against a real tenant** (2026-06-02): in-chat device-code auth
 (MSAL device-code with a pending/background model so the code surfaces in the tool result —
 no terminal), all 7 read tools, and the full create→edit→delete authoring round-trip. The
 auth maze (specific tenant + Flow Service delegated perm + specific scopes not `.default` +
@@ -109,4 +108,4 @@ success); server.json description must be ≤100 chars (registry rejects longer)
   local copy uses `${MS365_*}` + `FLOW_SCOPES` + `ENABLE_WRITE_OPS=true` and is intentionally
   uncommitted.
 - Publish workflow actions run on deprecated Node 20 (checkout/setup-node/etc.).
-- Consider a dedicated public-client app instead of reusing `Civala-Microsoft365-MCP`.
+- Consider a dedicated public-client app instead of reusing a shared Microsoft 365 app.

@@ -12,7 +12,7 @@ import { PublicClientApplication } from "@azure/msal-node"
 
 const clientId = process.env.AZURE_CLIENT_ID
 const tenantId = process.env.AZURE_TENANT_ID || "common"
-const env = process.argv[2] || "Default-4d68a3d9-bb53-47bd-962e-424ecece3395"
+const env = process.argv[2] || `Default-${tenantId}`
 const scopes = ["https://service.flow.microsoft.com/Flows.Read.All"]
 const cachePath = `${homedir()}/.cache/power-automate-mcp/token.json`
 

@@ -19,10 +19,9 @@ Default api-version: `2016-11-01`
 | 8   | **PUT permissions body** for `add_flow_owner` — the exact payload shape. v1 sends `{ properties: { principal: { id, type:"User" }, roleName } }`.                      | ❓ unverified | _adjust if the API rejects it_                            |
 | 9   | **resubmit path** — `.../triggers/{trigger}/histories/{run}/resubmit`. Confirm trigger name source (from `get_flow` definition triggers).                              | ❓ unverified |                                                           |
 
-## Verified findings — first real run (2026-06-02, Civala tenant)
+## Verified findings — first real run (2026-06-02)
 
-Ran against tenant `4d68a3d9-…` (civala.com) reusing the `Civala-Microsoft365-MCP` app
-(`7094d3e5-…`). 6 of 7 read tools work.
+Ran against a real tenant, reusing a shared Microsoft 365 app registration. 6 of 7 read tools work.
 
 **Auth — the full chain that actually works (and the four walls hit getting there):**
 
